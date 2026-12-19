@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纸间逐鹿 · 创新创意作品 | 胡维维 P251012162</title>
+<meta name="description" content="定格动画创意作品《纸间逐鹿》—— 学号 P251012162 胡维维。在线播放、创作说明与工程文件。">
+<style>
+  :root{
+    --ink:#1f1a16;
+    --ink-2:#5a4f45;
+    --ink-3:#8b7d70;
+    --line:#e4dbd0;
+    --paper:#faf7f1;
+    --paper-2:#fffdf9;
+    --card:#ffffff;
+    --accent:#b4462f;
+    --accent-2:#c98a2e;
+    --accent-soft:#fdf1ea;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 500px at 12% -8%, #fdf2e3 0%, rgba(253,242,227,0) 60%),
+      radial-gradient(1000px 460px at 92% 0%, #f8ece0 0%, rgba(248,236,224,0) 58%),
+      var(--paper);
+    color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+    line-height:1.75;
+    font-size:16px;
+  }
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px;}
+
+  /* ---------- 顶部 ---------- */
+  header.top{
+    padding:44px 0 26px;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);
+    font-weight:600;
+  }
+  .eyebrow::before{
+    content:"";width:22px;height:1px;background:var(--accent);display:block;
+  }
+  h1{
+    margin:14px 0 10px;
+    font-size:clamp(30px,5.2vw,50px);
+    letter-spacing:.04em;
+    font-weight:800;
+    line-height:1.16;
+    background:linear-gradient(96deg,#3b2a1d 0%, #9c4a2c 52%, #c98a2e 100%);
+    -webkit-background-clip:text;background-clip:text;
+    color:transparent;
+  }
+  .sub{
+    color:var(--ink-2);font-size:clamp(14px,1.9vw,16.5px);margin:0;
+    max-width:640px;
+  }
+  .facts{
+    display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;
+  }
+  .fact{
+    background:var(--card);border:1px solid var(--line);border-radius:999px;
+    padding:6px 14px;font-size:13.5px;color:var(--ink-2);
+  }
+  .fact b{color:var(--ink);font-weight:700;}
+
+  /* ---------- 播放器 ---------- */
+  .stage{
+    margin-top:26px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:14px;
+    box-shadow:0 22px 48px -30px rgba(90,64,40,.5), 0 2px 8px -4px rgba(90,64,40,.18);
+  }
+  .player{
+    position:relative;border-radius:12px;overflow:hidden;background:#141010;
+    aspect-ratio:16/9;
+  }
+  .player video{width:100%;height:100%;display:block;object-fit:contain;background:#141010;}
+  .stage-cap{
+    display:flex;justify-content:space-between;align-items:baseline;
+    gap:14px;padding:12px 6px 2px;flex-wrap:wrap;
+  }
+  .stage-cap .t{font-weight:700;font-size:15px;}
+  .stage-cap .m{font-size:13px;color:var(--ink-3);}
+
+  /* ---------- 通用卡片 ---------- */
+  section{margin-top:44px;}
+  h2{
+    font-size:clamp(19px,2.7vw,23px);margin:0 0 6px;font-weight:800;
+    letter-spacing:.02em;display:flex;align-items:center;gap:10px;
+  }
+  h2::before{
+    content:"";width:9px;height:9px;border-radius:2px;
+    background:linear-gradient(140deg,var(--accent),var(--accent-2));
+    transform:rotate(45deg);flex:0 0 auto;
+  }
+  .lead{color:var(--ink-2);font-size:14.5px;margin:0 0 18px;}
+
+  .grid{display:grid;gap:16px;}
+  .grid.c3{grid-template-columns:repeat(3,1fr);}
+  .grid.c2{grid-template-columns:repeat(2,1fr);}
+  @media(max-width:760px){.grid.c3,.grid.c2{grid-template-columns:1fr;}}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:20px;
+    box-shadow:0 14px 30px -26px rgba(90,64,40,.55);
+  }
+  .card h3{margin:0 0 8px;font-size:16px;font-weight:700;letter-spacing:.02em;}
+  .card p{margin:0;color:var(--ink-2);font-size:14.5px;}
+  .num{
+    display:inline-block;font-size:12px;font-weight:800;letter-spacing:.1em;
+    color:var(--accent);background:var(--accent-soft);
+    border:1px solid #f2d9cd;border-radius:6px;padding:2px 8px;margin-bottom:10px;
+  }
+
+  /* ---------- 创作说明 ---------- */
+  .note{
+    background:var(--paper-2);border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:12px;padding:22px 24px;
+  }
+  .note p{margin:0 0 14px;color:var(--ink-2);font-size:14.8px;}
+  .note p:last-child{margin-bottom:0;}
+  .note strong{color:var(--ink);}
+
+  /* ---------- 素材表 ---------- */
+  table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+  thead th{
+    text-align:left;background:#fbf6ee;color:var(--ink-2);
+    font-weight:700;font-size:13px;letter-spacing:.05em;
+    padding:12px 16px;border-bottom:1px solid var(--line);
+  }
+  tbody td{padding:13px 16px;border-bottom:1px solid #f0e9df;color:var(--ink-2);vertical-align:middle;}
+  tbody tr:last-child td{border-bottom:none;}
+  tbody tr:hover{background:#fffcf7;}
+  .dl{
+    display:inline-block;font-size:13px;font-weight:700;color:var(--accent);
+    border:1px solid #ecd3c8;background:var(--accent-soft);border-radius:8px;
+    padding:5px 12px;text-decoration:none;white-space:nowrap;
+    transition:.18s;
+  }
+  .dl:hover{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+  /* ---------- 页脚 ---------- */
+  footer{
+    margin-top:56px;padding:26px 0 44px;border-top:1px solid var(--line);
+    color:var(--ink-3);font-size:13px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  }
+  footer .sig{color:var(--ink-2);font-weight:600;}
+
+  /* ---------- 手机端 ---------- */
+  @media(max-width:520px){
+    header.top{padding:30px 0 18px;}
+    .stage{padding:10px;border-radius:16px;}
+    .note{padding:18px;}
+    thead th:nth-child(3),tbody td:nth-child(3){display:none;}
+    footer{flex-direction:column;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <span class="eyebrow">Creative Stop-Motion Work</span>
+    <h1>纸间逐鹿</h1>
+    <p class="sub">一部以手工纸雕与定格手法完成的创意短片：纸片在木台上被逐帧唤醒，微缩的少年与白鹿在林间相遇。</p>
+    <div class="facts">
+      <span class="fact">作者 <b>胡维维</b></span>
+      <span class="fact">学号 <b>P251012162</b></span>
+      <span class="fact">片长 <b>1 分 00 秒</b></span>
+      <span class="fact">规格 <b>1920×1080 · 30fps</b></span>
+      <span class="fact">类型 <b>创新创意作品</b></span>
+    </div>
+  </header>
+
+  <div class="stage">
+    <div class="player">
+      <video id="mainVideo" controls playsinline preload="metadata" poster="assets/cover.jpg">
+        <source src="assets/creative-work.mp4" type="video/mp4">
+        你的浏览器暂不支持 HTML5 视频播放，请点击下方素材表中的视频文件直接下载观看。
+      </video>
+    </div>
+    <div class="stage-cap">
+      <span class="t">P251012162 胡维维 · 创新创意作品</span>
+      <span class="m">建议全屏观看 · 开启声音</span>
+    </div>
+  </div>
+
+  <section>
+    <h2>作品创意说明</h2>
+    <p class="lead">三个维度看这部短片：它想说什么、用什么手段说、以及它能被谁使用。</p>
+    <div class="grid c3">
+      <div class="card">
+        <span class="num">立意</span>
+        <h3>逐鹿，是寻找而非猎取</h3>
+        <p>少年在纸做的林间追随一头白鹿。场景是假的，脚步是真的——用童稚的追逐，讲一次关于"向往"的出发。</p>
+      </div>
+      <div class="card">
+        <span class="num">手法</span>
+        <h3>纸片逐帧唤醒</h3>
+        <p>主体由纸张裁切、拼贴成微缩实体，在实拍木台上逐帧挪动。每一次位移都以毫米计，靠时间把静物连成动作。</p>
+      </div>
+      <div class="card">
+        <span class="num">价值</span>
+        <h3>可复用的手作样本</h3>
+        <p>全流程不依赖三维软件，材料与光源均为日常可得。它可作为纸雕定格动画的教学示范，也可供同类短片在置景与运镜上参考。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>创作路径</h2>
+    <p class="lead">从一张纸到一段影像，中间经过的四个环节。</p>
+    <div class="note">
+      <p><strong>一、造型与置景。</strong>先确定"林"与"鹿"两组形象，用彩色卡纸与铜版纸裁切、卷折成有厚度的立体件，在木台上铺设可移动的地形层，让纸面保留手作边缘的毛刺感。</p>
+      <p><strong>二、分镜与节奏。</strong>全片按追逐的行进线推进：进入林间 → 发现鹿迹 → 并肩前行。分镜先定关键姿态帧，再回填中间动画，避免逐帧无目的漂移。</p>
+      <p><strong>三、逐帧拍摄。</strong>固定机位与侧向柔光，每挪动一次拍摄一格，按 30fps 的时间基准换算位移量，使"顿挫感"落在可控范围内。</p>
+      <p><strong>四、剪辑与声音。</strong>后期统一色彩，把纸质的暖调压实；铺上环境音与脚步声，让静物的移动获得重量。全片成片 1 分钟，无对白，靠动作与声音叙事。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>工程文件与素材</h2>
+    <p class="lead">成片与配套文件均可直接下载，用于提交、展映或教学参考。</p>
+    <table>
+      <thead>
+        <tr><th>文件</th><th>说明</th><th>格式 / 规格</th><th>下载</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>创新创意作品（成片）</td>
+          <td>本片最终成片，含完整音画</td>
+          <td>MP4 · 1920×1080 · 1 分 00 秒</td>
+          <td><a class="dl" href="assets/creative-work.mp4" download>下载</a></td>
+        </tr>
+        <tr>
+          <td>封面帧</td>
+          <td>片中取景静帧，可用作宣传图</td>
+          <td>JPG · 1280×720</td>
+          <td><a class="dl" href="assets/cover.jpg" download>下载</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <span class="sig">胡维维 · 学号 P251012162 · 创新创意作品《纸间逐鹿》</span>
+    <span>页面与影像内容版权归作者所有，仅供教学与展映使用。</span>
+  </footer>
+
+</div>
+</body>
+</html>
